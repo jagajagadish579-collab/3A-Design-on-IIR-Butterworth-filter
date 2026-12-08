@@ -81,7 +81,5 @@ xgrid();
 
 # RESULT:
 
-thus design of BUTTERWORTH  low pass  IIR filter waveforms were plotted and output was verified
-
 Thus, design of Butterworth Low pass IIR filter waveforms were plotted and output was verified.
 
