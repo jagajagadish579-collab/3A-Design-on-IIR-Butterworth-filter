@@ -14,15 +14,15 @@ clc;
 clear;
 close;
 
-wp = input("Enter the pass band frequency (radians) = ");
+wp = input("Enter the pass band frequency (radians) = 1");
 
-ws = input("Enter the stop band frequency (radians) = ");
+ws = input("Enter the stop band frequency (radians) = 1 ");
 
-alphap = input("Enter the pass band attenuation (dB) = ");
+alphap = input("Enter the pass band attenuation (dB) = 1");
 
-alphas = input("Enter the stop band attenuation (dB) = ");
+alphas = input("Enter the stop band attenuation (dB) = 1");
 
-T = input("Enter the value of sampling time = ");
+T = input("Enter the value of sampling time = 1 ");
 
 omegaap = (2/T)*tan(wp/2);
 
